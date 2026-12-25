@@ -1,0 +1,7 @@
+# status is Open or Merged. Change it when the pull request lands.
+- project: Project-MONAI / MONAI
+  title: Fix runtests.sh when the Python path contains spaces
+  what: The test script of this medical imaging framework broke when Python was installed in a folder such as "Program Files". The fix comes with a regression test.
+  ref: "#9372"
+  url: https://github.com/Project-MONAI/MONAI/pull/9372
+  status: Open

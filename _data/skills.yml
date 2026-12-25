@@ -1,0 +1,10 @@
+- area: Computer vision and ML
+  items: PyTorch, TensorFlow, OpenCV, scikit-learn, Hugging Face, YOLO, MediaPipe, ONNX
+- area: Retrieval and agents
+  items: LangChain, LangGraph, Qdrant, FAISS, Milvus
+- area: Backend and web
+  items: FastAPI, Flask, Node.js, React, .NET, MongoDB, MySQL, SQL Server
+- area: Data and infrastructure
+  items: Spark, Kafka, Airflow, AWS, Docker, Grafana, Prometheus, Pandas, NumPy
+- area: Languages
+  items: Python, SQL, JavaScript, Java, C++, C

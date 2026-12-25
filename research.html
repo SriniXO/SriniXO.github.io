@@ -1,0 +1,15 @@
+---
+layout: page
+title: Research
+permalink: /research/
+summary: I work on computer vision that measures the real world with ordinary cameras and small GPUs, and on checking how far the results can be trusted.
+---
+<nav class="areas" aria-label="Research areas">{% for f in site.data.focus %}<a href="#{{ f.id }}"><span class="tile {{ f.id }}">{% include icon.html name=f.icon %}</span>{{ f.area }}</a>{% endfor %}</nav>
+{% for f in site.data.focus %}<section class="area" id="{{ f.id }}">
+  <h2>{{ f.area }}</h2>
+  <div><p class="question">{{ f.question }}</p>
+  <h3>What I have built</h3><ul class="dots">{% for b in f.built %}<li>{{ b }}</li>{% endfor %}</ul>
+  <h3>Tools</h3><p>{{ f.tools }}</p>
+  <p><a href="{{ f.link | relative_url }}">{{ f.work }}</a></p></div>
+</section>{% endfor %}
+<section class="area"><h2>Research in progress</h2><div>{% include progress.html %}</div></section>

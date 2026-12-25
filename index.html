@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<main id="main">
+<div class="hero"><div class="wrap">
+  <div class="who">
+    <h1>Srinivasan Narasimhan</h1>
+    <p class="lead soft">I build computer vision and machine learning systems that measure what they see.</p>
+    <p>B.Tech in Computer Science, SRM Institute of Science and Technology</p>
+  </div>
+  <div class="portrait"><img src="{{ '/assets/img/portrait-cutout.webp' | relative_url }}" width="838" height="942" alt="Portrait of Srinivasan Narasimhan in glasses and a light blue shirt">{% include links.html %}</div>
+</div></div>
+
+<div class="wrap stack">
+<section class="panel" id="about">
+  <div class="statement">
+    <h2>I want computer vision to run on ordinary hardware.</h2>
+    <p class="soft">I’m a final-year student at SRM. I do independent research on rebuilding 3D scenes from photos. At SRM, I worked on reading stress, drowsiness and cognitive load from a single webcam. I plan to go on to a PhD.</p>
+  </div>
+  <ul class="facts">
+    <li><span class="mark" aria-hidden="true">SRM</span><div><b>SRM Institute of Science and Technology</b><p>B.Tech in Computer Science and Engineering</p><p>CGPA 8.78, graduating in 2027</p></div></li>
+    <li><span class="mark" aria-hidden="true">{% include icon.html name='chip' %}</span><div><b>Final-year project</b><p>Energy-aware hyperparameter and architecture search for efficient deep learning</p></div></li>
+    <li><span class="mark" aria-hidden="true">{% include icon.html name='check' %}</span><div><b>Clubs</b><p>IEEE GRSS Student Chapter, CINTELS NextGen AI Club, DSA technical team</p></div></li>
+  </ul>
+</section>
+
+<section class="panel" id="open-source">
+  <div class="head"><h2>Open source</h2><a href="{{ '/open-source/' | relative_url }}">Details</a></div>
+  {% include opensource.html %}
+</section>
+
+<section id="work">
+  <div class="head"><h2>Selected work</h2><a href="{{ '/projects/' | relative_url }}">All projects</a></div>
+  {% assign ps = site.projects | sort: "order" %}{% for p in ps %}{% include work.html p=p %}{% endfor %}
+</section>
+
+<section class="panel" id="focus">
+  <div class="head"><h2>Research focus</h2><a href="{{ '/research/' | relative_url }}">Questions and methods</a></div>
+  <ul class="focus">{% for f in site.data.focus %}<li><span class="tile {{ f.id }}">{% include icon.html name=f.icon %}</span><div><h3>{{ f.area }}</h3><p class="soft">{{ f.what }}</p><p><a href="{{ f.link | relative_url }}">{{ f.work }}</a></p></div></li>{% endfor %}</ul>
+</section>
+
+<section class="panel" id="progress">
+  <div class="head"><h2>Research in progress</h2></div>
+  {% include progress.html %}
+</section>
+
+<section class="panel" id="experience">
+  <div class="head"><h2>Experience</h2><a href="{{ '/experience/' | relative_url }}">Full experience</a></div>
+  {% include jobs.html %}
+</section>
+
+<section class="panel" id="skills">
+  <div class="head"><h2>Skills</h2></div>
+  <dl class="wide">{% for s in site.data.skills %}<div><dt>{{ s.area }}</dt><dd>{{ s.items }}</dd></div>{% endfor %}</dl>
+</section>
+</div>
+</main>
+<script src="{{ '/assets/js/face.js' | relative_url }}"></script>

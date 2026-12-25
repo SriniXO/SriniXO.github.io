@@ -1,0 +1,11 @@
+---
+layout: page
+title: Experience
+permalink: /experience/
+summary: Research, internships, education and the tools I use.
+---
+<div class="stack">
+<section class="panel">{% include jobs.html %}</section>
+<section class="panel"><h2>Education</h2><ul class="jobs one"><li><span class="mark" aria-hidden="true">SRM</span><div><b>SRM Institute of Science and Technology</b><p>B.Tech in Computer Science and Engineering</p><p class="soft">CGPA 8.78</p><p class="mono when">Graduating in 2027</p></div></li></ul></section>
+<section class="panel"><h2>Skills</h2><dl class="wide">{% for s in site.data.skills %}<div><dt>{{ s.area }}</dt><dd>{{ s.items }}</dd></div>{% endfor %}</dl></section>
+</div>

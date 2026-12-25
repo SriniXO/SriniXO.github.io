@@ -1,0 +1,6 @@
+{% assign w = include.p %}<article class="work">
+<figure>{% if w.showcase %}{% include face.html %}{% else %}<img src="{{ '/assets/figures/' | append: w.figure | relative_url }}" width="800" height="450" alt="{{ w.alt }}">{% endif %}<figcaption>{{ w.caption }}</figcaption></figure>
+<div><h3><a href="{{ w.url | relative_url }}">{{ w.title | replace: 'Multi-Cue', '<span class="nb">Multi-Cue</span>' | replace: 'Micro-Drowsiness', '<span class="nb">Micro-Drowsiness</span>' }}</a></h3>
+<p class="meta">{{ w.byline }}</p>{% if w.result %}<p class="result">{{ w.result }}</p>{% endif %}<p class="soft">{{ w.summary }}</p>
+{% include actions.html p=w %}</div>
+</article>

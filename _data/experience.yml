@@ -1,0 +1,17 @@
+# group is Research or Industry. "when" and "what" are optional. "mark" is the short text in the square.
+- group: Research
+  mark: IR
+  role: 3D computer vision, mentored by Dr. Arun Balajee Vasudevan
+  org: Independent research
+  what: Working on 3D scene reconstruction from photos.
+- group: Industry
+  mark: H
+  role: Cloud Engineering Intern
+  org: Hepro AI
+  when: Nov 2025 to Jan 2026
+  what: Worked on data pipelines using AWS tools.
+- group: Industry
+  mark: "N"
+  role: Software Development Intern
+  org: NOVAC Technology Solutions
+  what: Worked with .NET and SQL Server in an Agile team, tracking work in Jira.

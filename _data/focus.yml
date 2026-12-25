@@ -1,0 +1,44 @@
+- id: people
+  icon: scan
+  area: Reading people from one camera
+  what: Tracking stress, drowsiness and mental effort together from an ordinary webcam, with nothing worn on the body.
+  link: /projects/single-camera-multi-cue/
+  work: Three signals read from the same video, in real time
+  question: How much can one ordinary camera tell about how a person is doing, and how sure can it be?
+  built:
+    - A framework that runs separate models for stress, micro-drowsiness and cognitive load on the same webcam video.
+    - Smoothing over recent frames, so one odd frame does not change the result.
+  tools: TensorFlow, LightGBM, MediaPipe Face Mesh, OpenCV
+- id: rooms
+  icon: cube
+  area: 3D vision from ordinary photos
+  what: Recovering real distances, shapes and sizes from a single picture, on hardware a student can own.
+  link: /projects/photo-to-3d-room/
+  work: One photo to a 3D room in 9.5 minutes, on a 6 GB laptop GPU
+  question: How much of a real space can be measured from a single photo?
+  built:
+    - A pipeline that estimates distances, finds the objects and gives each one a size and a 3D shape.
+    - A browser simulator that shows the room beside the photo it came from.
+  tools: Depth Anything 3, SAM 3, SAM 3D Objects, three.js
+- id: efficient
+  icon: chip
+  area: Efficient deep learning
+  what: Getting the same accuracy for less time and energy. My final-year project is on energy-aware hyperparameter and architecture search.
+  link: /projects/parallel-ensemble/
+  work: A three-model ensemble, 26.4× faster on one laptop GPU
+  question: What does accuracy cost in time and energy, and how much of that cost is avoidable?
+  built:
+    - A benchmark of four ways to run a BERT, RoBERTa and ELECTRA ensemble on 100,000 articles.
+    - In progress, a search for models that weighs energy use alongside accuracy.
+  tools: PyTorch, CUDA streams, Hugging Face Transformers
+- id: answers
+  icon: check
+  area: Answers you can check
+  what: Retrieval systems that cite the page, verify their numbers and decline when the evidence is missing.
+  link: /projects/zecho/
+  work: 49% of the evidence found in the top five passages, up from 38%
+  question: How can a system show its evidence, and say so when it has none?
+  built:
+    - Question answering over SEC filings with page citations and a check on every number.
+    - Retrieval measured one change at a time on the public FinanceBench benchmark.
+  tools: LangGraph, Qdrant, bge-m3, FastAPI

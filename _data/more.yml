@@ -1,0 +1,27 @@
+# Projects with a figure show as cards, the rest as a list.
+- name: Cricket Vision AI
+  tag: vision
+  figure: cricket.svg
+  alt: Diagram of the four phases of a batting stroke, from backlift to follow-through.
+  url: https://github.com/SriniXO/Cricket-Analysis
+  what: Splits a batting stroke into phases, scores eight biomechanical metrics out of 10 and suggests drills for the flaws it finds.
+  tools: MediaPipe, YOLOv8, ONNX, React
+- name: FinGPT
+  tag: language
+  figure: fingpt.svg
+  alt: Diagram. Filings, transcripts and CSV data go into FinGPT, which gives cited answers, a risk lab and a fraud lab.
+  url: https://github.com/SriniXO/FinGPT
+  what: Answers questions about uploaded financial documents, with numbered citations back to the source. The risk and fraud labs are demos.
+  tools: FAISS, Groq, XGBoost, React
+- name: DataForge AI
+  tag: systems
+  figure: dataforge.svg
+  alt: Diagram of a data pipeline that parses, cleans, checks, embeds and indexes files, and tracks lineage.
+  url: https://github.com/SriniXO/DataForge-AI
+  what: Ingests, checks and indexes files, then answers questions about them with scored sources.
+  tools: Milvus, Airflow, Kafka, Spark
+- name: MedOps
+  tag: systems
+  url: https://github.com/SriniXO/MedOps
+  what: Pharmacy tracking system with an automated build and deployment pipeline.
+  tools: MongoDB, Express, React, Node.js, Jenkins, Docker, Kubernetes

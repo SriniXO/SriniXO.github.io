@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <h1{% if page.showcase %} class="long"{% endif %}>{{ page.title | replace: 'Multi-Cue', '<span class="nb">Multi-Cue</span>' | replace: 'Micro-Drowsiness', '<span class="nb">Micro-Drowsiness</span>' }}</h1>
+  <p class="meta">{{ page.byline }}</p>
+  <p class="lead">{% if page.result %}{{ page.result }} {% endif %}{{ page.summary }}</p>
+  <ul class="actions">{% if page.demo %}<li><a href="{{ page.demo }}">{% include icon.html name='play' %}<span>Demo</span></a></li>{% endif %}<li><a href="{{ page.repo }}">{% include icon.html name='code' %}<span>Code</span></a></li></ul>
+</div></div>
+<div class="wrap page-body article">
+<img class="fig" src="{{ '/assets/figures/' | append: page.figure | relative_url }}" alt="{{ page.alt }}">
+{{ content }}
+<h2>Built with</h2>
+<p>{{ page.tools }}</p>
+<p><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+</div>
+</main>

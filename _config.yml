@@ -1,0 +1,16 @@
+title: Srinivasan Narasimhan
+description: Computer science student at SRM building computer vision and machine learning systems.
+url: https://srinixo.github.io
+baseurl: ""
+email: srini6133srini@gmail.com
+github: https://github.com/SriniXO
+linkedin: https://www.linkedin.com/in/srini1185v/
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

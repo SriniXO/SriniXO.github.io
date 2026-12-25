@@ -1,0 +1,2 @@
+<ul class="prs">{% for o in site.data.opensource %}<li class="{{ o.status | downcase }}">{% if o.status == 'Merged' %}{% include icon.html name='merged' %}{% else %}{% include icon.html name='pr' %}{% endif %}
+<div><p class="soft">{{ o.project }}</p><b><a href="{{ o.url }}">{{ o.title }}</a></b>{% if include.full %}<p>{{ o.what }}</p>{% endif %}<p class="soft small">{{ o.ref }}</p></div><span class="state">{{ o.status }}</span></li>{% endfor %}</ul>

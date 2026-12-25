@@ -1,0 +1,3 @@
+{% assign groups = "Research,Industry" | split: "," %}{% for g in groups %}<h3 class="group">{{ g }}</h3><ul class="jobs">
+{% for j in site.data.experience %}{% if j.group == g %}<li><span class="mark" aria-hidden="true">{{ j.mark }}</span><div><b>{{ j.org }}</b>{% if j.unit %}<p>{{ j.unit }}</p>{% endif %}<p>{{ j.role }}</p>{% if j.what %}<p class="soft">{{ j.what }}</p>{% endif %}{% if j.when %}<p class="mono when">{{ j.when }}</p>{% endif %}</div></li>
+{% endif %}{% endfor %}</ul>{% endfor %}
