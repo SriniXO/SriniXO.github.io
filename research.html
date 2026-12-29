@@ -6,7 +6,7 @@ summary: I work on computer vision that measures the real world with ordinary ca
 ---
 <nav class="areas" aria-label="Research areas">{% for f in site.data.focus %}<a href="#{{ f.id }}"><span class="tile {{ f.id }}">{% include icon.html name=f.icon %}</span>{{ f.area }}</a>{% endfor %}</nav>
 {% for f in site.data.focus %}<section class="area" id="{{ f.id }}">
-  <h2>{{ f.area }}</h2>
+  {% assign p = site.projects | where: "url", f.link | first %}<div class="area-side"><h2>{{ f.area }}</h2>{% if p.figure %}<a href="{{ p.url | relative_url }}" aria-label="{{ p.title }}"><img src="{{ '/assets/figures/' | append: p.figure | relative_url }}" alt="{{ p.alt }}"></a>{% endif %}</div>
   <div><p class="question">{{ f.question }}</p>
   <h3>What I have built</h3><ul class="dots">{% for b in f.built %}<li>{{ b }}</li>{% endfor %}</ul>
   <h3>Tools</h3><p>{{ f.tools }}</p>

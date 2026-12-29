@@ -137,11 +137,13 @@ dd{color:var(--soft)}
 .areas a{display:flex;align-items:center;gap:.9rem;padding:1.1rem;color:inherit;text-decoration:none;font-weight:500;line-height:1.3}
 .areas a+a{border-left:1px solid var(--line)}
 .areas a:hover{background:var(--bg)}
-.area{display:grid;grid-template-columns:1fr 1.9fr;gap:1.2rem 3rem;padding-block:3rem}
+.area{display:grid;grid-template-columns:1fr 1.35fr;gap:1.2rem 3rem;padding-block:3rem}
 .area+.area{border-top:1px solid var(--line)}
 .area:last-child{padding-bottom:0}
-.area>div{display:grid;gap:.7rem}
+.area>div{display:grid;gap:.7rem;align-content:start}
 .area h3{margin-top:.8rem}
+.area .area-side{gap:1.3rem;align-content:start}
+.area-side img{width:100%;border:1px solid var(--line);border-radius:14px}
 .question{font-size:1.45rem;line-height:1.35;letter-spacing:-.015em;text-wrap:balance}
 .dots li,.article ul:not([class]) li{padding-left:1.1rem;position:relative}
 .dots li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--soft)}
